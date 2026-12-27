@@ -1,7 +1,7 @@
 // Cada pasta da app tem versões independentes, mesmo no mesmo domínio.
 const ROOT = self.registration.scope;
 const PREFIX = 'plateia:' + encodeURIComponent(ROOT) + ':';
-const CACHE = PREFIX + '0.6.2-2cde4a3be9';
+const CACHE = PREFIX + '0.6.3-bb13289d27';
 const ICON = new URL('icon.png', ROOT).href;
 const INDEX = new URL('index.html', ROOT).href;
 
